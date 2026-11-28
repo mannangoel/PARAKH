@@ -237,4 +237,4 @@ Frontend runs at **http://localhost:5173**.
 
 ---
 
-> Built for hackathons and real-world regulatory tooling. PARAKH demonstrates how neuro-symbolic AI — pairing structured legal knowledge retrieval with LLM reasoning — can make compliance auditing precise, explainable, and scalable. It also serves as a reference implementation for studying failure modes in RAG-based systems deployed in regulated domains: false compliance signals, retrieval gaps, prompt injection, and automation bias.
+> PARAKH demonstrates how neuro-symbolic AI — pairing structured legal knowledge retrieval with LLM reasoning — can make compliance auditing precise, explainable, and scalable. It also serves as a reference implementation for studying failure modes in RAG-based systems deployed in regulated domains: false compliance signals, retrieval gaps, prompt injection, and automation bias.
